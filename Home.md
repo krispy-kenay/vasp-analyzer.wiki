@@ -9,7 +9,7 @@ Small package to load vasprun.xml files and perform analysis on the spin-splitti
 You can install this package directly from github using `pip` (Assuming you have access to this repo at that time). 
 
 ```bash
-pip install git+https://github.com/krispy-kenay/vasp-ss-analyzer.git
+pip install git+https://github.com/krispy-kenay/vasp-analyzer.git
 ```
 
 ## What now?
