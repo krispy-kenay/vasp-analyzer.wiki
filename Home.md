@@ -6,7 +6,14 @@ Small package to load vasprun.xml files and perform analysis on the spin-splitti
 # Get started
 
 ## Installation
-You can install this package directly from github using `pip` (Assuming you have access to this repo at that time). 
+
+The intended way to install this package is to download the latest version from [[releases | https://github.com/krispy-kenay/vasp-analyzer/releases]] and then use pip to install it:
+
+```bash
+pip install vasp_analyzer-VERSION.tar.gz
+```
+
+This package can also be directly installed from github using `pip` (Assuming you have access to this repo). 
 
 ```bash
 pip install git+https://github.com/krispy-kenay/vasp-analyzer.git
