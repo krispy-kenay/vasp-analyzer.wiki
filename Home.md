@@ -12,4 +12,4 @@ pip install git+https://github.com/krispy-kenay/vasp-ss-analyzer.git
 ```
 
 ***
-- [Tutorial](/Tutorial)
+- [Tutorial](Tutorial)
