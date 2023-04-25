@@ -1,12 +1,20 @@
-# Overview
+***
+
+### Overview
 
 - [[Home | Home]]
 - [[Tutorial | Tutorial]]
 - [[Input files | Input]]
 
-# Documentation
+
+***
+
+
+### Documentation
 
 - [[VASP | VASP]]
 - [[KPOINTS | KPOINTS]]
 - [[DOS | DOS]]
 - [[INCAR | INCAR]]
+
+***
