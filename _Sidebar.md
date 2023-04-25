@@ -1,5 +1,3 @@
-***
-
 ### Overview
 
 - [[Home | Home]]
@@ -16,5 +14,3 @@
 - [[KPOINTS | KPOINTS]]
 - [[DOS | DOS]]
 - [[INCAR | INCAR]]
-
-***
