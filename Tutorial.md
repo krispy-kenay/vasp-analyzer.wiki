@@ -32,6 +32,8 @@ Now you are ready to use it!
 
 # Basic functionality
 
+The `VASP` function includes many useful functions to get data in a format that can be used directly with the included plotter.
+
 ## Density of states
 
 The density of states can now be accessed from the `vasp` object as follow:
@@ -40,7 +42,7 @@ The density of states can now be accessed from the `vasp` object as follow:
 total_dos = vasp.get_total_dos()
 ```
 
-There are further methods to get calculated partial densities of states:
+There are further methods to get calculated partial densities of states (make sure your calculation includes partial density of states, otherwise this won't work):
 
 ```python
 # Density by element present
