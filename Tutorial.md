@@ -28,4 +28,31 @@ vasp = VASP(file = PATH + relative_path)
 ```
 
 Now you are ready to use it! 
-> **Note:** The object does not load the `vasprun.xml` at this point yet (to minimize RAM usage), but it will load necessary parts once they are needed.
+> **Note:** The object does not load the `vasprun.xml` at this point yet, but it will load necessary parts of the file once they are needed.
+
+# Basic functionality
+
+## Density of states
+
+The density of states can now be accessed from the `vasp` object as follow:
+
+```python
+total_dos = vasp.get_total_dos()
+```
+
+There are further methods to get calculated partial densities of states:
+
+```python
+# Density by element present
+element_dos = vasp.get_element_dos()
+# Density by orbitals
+spd_dos = vasp.get_orbital_dos()
+# Density by orbitals per element
+element_spd_dos = vasp.get_element_orbital_dos()
+```
+
+Any of these can be used with the included plotter (explained later) or you can set `..._dos(plot=True)` in the function argument to quickly generate a default plot without much hassle.
+
+## Band Structure
+
+
