@@ -24,7 +24,14 @@ relative_path = "path/to/calculation/vasprun.xml"
 And then create a `VASP` object with an associated path:
 
 ```python
-vasp = VASP(file = PATH + relative_path)
+vasp = VASP(filepath = PATH + relative_path)
+```
+
+Alternatively, you can create an empty `VASP` object and then add the path to the file afterwards:
+
+```python
+vasp = VASP()
+vasp.add_filepath(PATH + relative_path)
 ```
 
 Now you are ready to use it! 
@@ -39,22 +46,37 @@ The `VASP` function includes many useful functions to get data in a format that 
 The density of states can now be accessed from the `vasp` object as follow:
 
 ```python
-total_dos = vasp.get_total_dos()
+total_dos = vasp.get_dos_total()
 ```
 
 There are further methods to get calculated partial densities of states (make sure your calculation includes partial density of states, otherwise this won't work):
 
 ```python
 # Density by element present
-element_dos = vasp.get_element_dos()
+element_dos = vasp.get_dos_element()
 # Density by orbitals
-spd_dos = vasp.get_orbital_dos()
+spd_dos = vasp.get_dos_orbital()
 # Density by orbitals per element
-element_spd_dos = vasp.get_orbital_element_dos()
+element_spd_dos = vasp.get_dos_orbital_element()
 ```
 
-Any of these can be used with the included plotter (explained later) or you can set `..._dos(plot=True)` in the function argument to quickly generate a default plot without much hassle.
+Any of these can be used with the included plotter (explained later) or you can set `get_dos_...(plot=True)` in the function argument to quickly generate a default plot without much hassle.
 
 ## Band Structure
 
+On the other hand, the default band structure can be accessed with:
+
+```python
+band = vasp.get_band_structure()
+```
+
+There is also a function which tries to identify bands based on their orbital character (PROCAR information) to identify which band is which when bands cross:
+
+```python
+matched_band = vasp.get_band_structure_matched()
+```
+
+> :warning: This function is not guaranteed to give useful results! Use with caution.
+
+Again, these can be used with the customizable included plotter or you can set `get_band_...(plot=True)` in the function argument to quickly generate a default plot.
 
