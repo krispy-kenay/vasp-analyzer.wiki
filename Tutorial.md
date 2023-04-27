@@ -50,7 +50,7 @@ element_dos = vasp.get_element_dos()
 # Density by orbitals
 spd_dos = vasp.get_orbital_dos()
 # Density by orbitals per element
-element_spd_dos = vasp.get_element_orbital_dos()
+element_spd_dos = vasp.get_orbital_element_dos()
 ```
 
 Any of these can be used with the included plotter (explained later) or you can set `..._dos(plot=True)` in the function argument to quickly generate a default plot without much hassle.
