@@ -78,5 +78,48 @@ matched_band = vasp.get_band_structure_matched()
 
 > :warning: This function is not guaranteed to give useful results! Use with caution.
 
-Again, these can be used with the customizable included plotter or you can set `get_band_...(plot=True)` in the function argument to quickly generate a default plot.
+Again, these can be used with the customizable included plotter.
 
+## Spin-splitting
+
+The most important feature here is to extract and plot the spin splitting. For the total spin splitting, it can be calculated using:
+
+```python
+splitting = vasp.get_splitting_normal_total()
+```
+
+While it can be calculated for only the occupied bands like this:
+
+```python
+splitting_occupied = vasp.get_splitting_normal_total()
+```
+
+## Plotter
+
+The plotter object can be obtained using this method:
+
+```python
+vplotter = vasp.get_plotter(size=None, width=None, height=None)
+```
+
+Where `size` or `width` and `height` can be used to set the size of the plot. If nothing is set, the plot will be variable size and adjust to your screen size.
+
+Next add relevant data to the plotter object:
+
+```python
+vplotter.add_bs(band_structure)
+#or
+vplotter.add_dos(density_of_states)
+#or
+vplotter.add_3d_scatter_weight(spin_splitting)
+#or
+vplotter.add_contour_weight(spin_splitting)
+```
+
+Where either `3d_scatter_weight` OR `countour_weight` can be used for the spin splitting (but not both!). Once all data has been added, it can simply be plotted using:
+
+```python
+vplotter.plot(filename=None)
+```
+
+This will automatically plot all the relevant plots. With the `filename` option, the plot can be saved (in .html or .png) format!
