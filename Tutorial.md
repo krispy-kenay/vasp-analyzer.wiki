@@ -91,7 +91,7 @@ splitting = vasp.get_splitting_normal_total()
 While it can be calculated for only the occupied bands like this:
 
 ```python
-splitting_occupied = vasp.get_splitting_normal_total()
+splitting_occupied = vasp.get_splitting_normal_occupied()
 ```
 
 ## Plotter
